@@ -1,4 +1,4 @@
-## Hi there 👋
+## Med student currently studying coding for private and community benifit
 
 <!--
 **sh08dy/sh08dy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
